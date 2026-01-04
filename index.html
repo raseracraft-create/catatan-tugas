@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Catatan Tugas - Stack</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Catatan Tugas</h1>
+
+      <input type="text" id="namaTugas" placeholder="Nama Tugas" />
+      <input type="date" id="deadline" />
+
+      <button class="btn tambah" onclick="pushTugas()">Tambah Tugas</button>
+      <button class="btn hapus" onclick="popTugas()">Hapus Tugas</button>
+
+      <h2>Daftar Tugas</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Tugas</th>
+            <th>Deadline</th>
+          </tr>
+        </thead>
+        <tbody id="tabelTugas"></tbody>
+      </table>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
